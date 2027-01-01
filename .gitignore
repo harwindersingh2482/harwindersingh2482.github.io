@@ -1,0 +1,11 @@
+node_modules
+dist
+# made by the Blender scripts, see README
+blender/*.blend
+blender/*.blend1
+blender/baked
+blender/stills
+__pycache__
+# pictures and logs of the checks
+review
+.claude
